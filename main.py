@@ -23,7 +23,10 @@ bytes on every run.
 """
 import os
 
-# The punch is the final word, "fork" — nothing may follow it.
+# Revision after re-reading the brief's economy weight: the
+# line stays one sentence with a semicolon hinge, so setup and
+# payoff share a breath. The punch is the final word, "fork" —
+# nothing may follow it.
 LINE = (
     "I opened the fridge at midnight for water; by 12:04 I'd eaten "
     "the labelled cheesecake and was negotiating with the fork."
